@@ -1,0 +1,13 @@
+{
+  "baseline_accuracy": 0.6944,
+  "finetuned_accuracy": 0.8056,
+  "improvement": 0.1111,
+  "test_set_size": 36,
+  "label_map": {
+    "Game Announcement": 0,
+    "Controversy/Criticism": 1,
+    "Player Actions": 2,
+    "Fan Highlight": 3
+  },
+  "model": "distilbert-base-uncased"
+}
